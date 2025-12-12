@@ -1,7 +1,3 @@
-<div align="center">
-<img src="/hanatour-logo.png" alt="하나투어" width="200" />
-</div>
-
 # 하나 루트맵 (Hana RouteMap)
 
 **하나투어 AI 여행 경로 시각화 도구** - Gemini 2.5 Flash 기반 전세계 여행 경로 시각화 서비스
@@ -69,10 +65,10 @@
 ## 🛠️ 기술 스택
 
 ### **Frontend**
-- **React 18**: 컴포넌트 기반 UI 개발
+- **React 19**: 컴포넌트 기반 UI 개발
 - **TypeScript**: 정적 타입 시스템을 통한 안정성 확보
 - **Vite**: 초고속 빌드 및 개발 서버
-- **Tailwind CSS**: 유틸리티 퍼스트 스타일링
+- **Tailwind CSS**: 유틸리티 퍼스트 스타일링 (CDN)
 
 ### **Visualization**
 - **D3.js (d3-geo, d3-selection, d3-zoom)**: SVG 기반 지도 투영 및 인터랙션 구현
