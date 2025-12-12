@@ -1,0 +1,5 @@
+{
+  "name": "유로루트 AI",
+  "description": "Gemini AI를 활용하여 도시 데이터를 정규화하고 좌표를 확보하는 지능형 여행 일정 빌더입니다.",
+  "requestFramePermissions": []
+}
